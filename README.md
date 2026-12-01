@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&amp;weight=700&amp;size=17&amp;color=0078D7&amp;center=true&amp;vCenter=true&amp;width=400&amp;height=40&amp;pause=100000&amp;lines=Hi%2C+I%27m+LI.+AI+Ecosystem+Builder" alt="Hi, I'm LI. AI Ecosystem Builder."/>
-  <p>Core contributor to <strong>Microsoft Agent Framework</strong>, <strong>ByteDance’s OpenViking</strong>, and <strong>Tencent’s ncnn</strong>.<br/>I build reliability into the systems that agents depend on, from workflow recovery and persistent memory to inference on edge devices.</p>
+  <p>Core contributor to <strong>Microsoft Agent Framework</strong> and <strong>ByteDance’s OpenViking</strong>, and contributor to <strong>Tencent’s ncnn</strong>.<br/>I build reliability into the systems that agents depend on, from workflow recovery and persistent memory to inference on edge devices.</p>
   <p>My research focus is <strong>embodied AI and world models</strong>. How should an agent change its next move when the world differs from its prediction?</p>
   <p><code>Shenzhen, China</code> &nbsp;·&nbsp; <a href="https://www.zhumengmiao.me">Website</a> &nbsp;·&nbsp; <a href="https://x.com/ktz03">X</a></p>
 </div>
@@ -11,7 +11,7 @@
 | --- | --- |
 | **[Microsoft Agent Framework](https://github.com/microsoft/agent-framework)** · Core contributor | **Workflow recovery.** I changed thread snapshots to retain a human reply so a workflow can resume with the answer already given. [Contribution record](https://github.com/ktz03/ktz03/blob/4ab7c8698e5a239b1a74b68093347712656016c8/README.md?plain=1#L61) · [Historical PR #8273](https://github.com/microsoft/agent-framework/pull/8273) |
 | **[ByteDance’s OpenViking](https://github.com/volcengine/OpenViking)** · Core contributor | **Agent memory.** I coauthored the LangChain fix that lets a restored conversation retain what was said, who said it, and which tools were called. [PR #6275, opened by @ehz0ah](https://github.com/volcengine/OpenViking/pull/6275) · [Coauthor credit](https://github.com/volcengine/OpenViking/commit/b1d0fa51ef253716fdec819615918352e97dfd41) |
-| **[Tencent’s ncnn](https://github.com/Tencent/ncnn)** · Core contributor | **Inference reliability.** I stabilized LogSumExp on CPU and Vulkan. Both backends now return a finite result for inputs like `[1000, 1000]`. [PR #7055](https://github.com/Tencent/ncnn/pull/7055) · [Numerical example](notes/ncnn-logsumexp.md) |
+| **[Tencent’s ncnn](https://github.com/Tencent/ncnn)** · Contributor | **Inference reliability.** I stabilized LogSumExp on CPU and Vulkan. Both backends now return a finite result for inputs like `[1000, 1000]`. [PR #7055](https://github.com/Tencent/ncnn/pull/7055) · [Numerical example](notes/ncnn-logsumexp.md) |
 
 As of December 1, 2026, **119 PRs I opened have merged across 38 upstream projects**, including **70** in the three projects above. [View public merged PRs](https://github.com/search?q=author%3Aktz03+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aktz03&type=pullrequests).
 

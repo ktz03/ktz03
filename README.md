@@ -13,7 +13,7 @@
 | **[ByteDance’s OpenViking](https://github.com/volcengine/OpenViking)** · Core contributor | **Agent memory.** I coauthored the LangChain fix that lets a restored conversation retain what was said, who said it, and which tools were called. [PR #6275, opened by @ehz0ah](https://github.com/volcengine/OpenViking/pull/6275) · [Coauthor credit](https://github.com/volcengine/OpenViking/commit/b1d0fa51ef253716fdec819615918352e97dfd41) |
 | **[Tencent’s ncnn](https://github.com/Tencent/ncnn)** · Contributor | **Inference reliability.** I stabilized LogSumExp on CPU and Vulkan. Both backends now return a finite result for inputs like `[1000, 1000]`. [PR #7055](https://github.com/Tencent/ncnn/pull/7055) · [Numerical example](notes/ncnn-logsumexp.md) |
 
-As of December 1, 2026, **119 PRs I opened have merged across 38 upstream projects**, including **70** in the three projects above. [View public merged PRs](https://github.com/search?q=author%3Aktz03+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aktz03&type=pullrequests).
+As of December 10, 2026, **123 PRs I opened have merged across 39 upstream projects**, including **70** in the three projects above. [View public merged PRs](https://github.com/search?q=author%3Aktz03+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aktz03&type=pullrequests).
 
 ## Collaboration
 
@@ -21,7 +21,9 @@ As of December 1, 2026, **119 PRs I opened have merged across 38 upstream projec
 - In Tencent ncnn, [@nihui](https://github.com/nihui) and I share credit on three merged PRs. In one, we changed how the pnnx converter stores boolean constants. [PR #7006](https://github.com/Tencent/ncnn/pull/7006) · [Coauthor credit](https://github.com/Tencent/ncnn/commit/8bc95a1e7fe430c0d6f988f6318c1a8791b78062).
 
 <details>
-<summary><strong>View 14 coauthored PRs</strong> · OpenViking 8 · ncnn 3 · Agent Framework 2 · Zuko 1</summary>
+<summary><strong>View 15 coauthored PRs</strong> · OpenViking 8 · ncnn 3 · Agent Framework 2 · Zuko 1 · scikit-uplift 1</summary>
+
+- [maks-sh/scikit-uplift#239](https://github.com/maks-sh/scikit-uplift/pull/239) — Release 0.6.0, incorporating [#227](https://github.com/maks-sh/scikit-uplift/pull/227) · PR by [@maks-sh](https://github.com/maks-sh) · [coauthor credit](https://github.com/maks-sh/scikit-uplift/commit/48046b8671784c43dc941b7925fc76239caa11cf)
 
 - [volcengine/OpenViking#7040](https://github.com/volcengine/OpenViking/pull/7040) — fix(langchain): preserve Unicode archive query terms · PR by [@ehz0ah](https://github.com/ehz0ah) · [coauthor credit](https://github.com/volcengine/OpenViking/commit/8dc1121102ab80378bac6e29a5ec2be798839717)
 - [probabilists/zuko#83](https://github.com/probabilists/zuko/pull/83) — Include broadcast bounds in Truncated batch shape · PR by [@francois-rozet](https://github.com/francois-rozet) · [coauthor credit](https://github.com/probabilists/zuko/commit/c000b19adbf0c0e83c612b3e826e896bd967fcf7)

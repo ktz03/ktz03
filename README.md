@@ -13,7 +13,7 @@
 | **[ByteDance’s OpenViking](https://github.com/volcengine/OpenViking)** · Core contributor | **Agent memory.** I coauthored the LangChain fix that lets a restored conversation retain what was said, who said it, and which tools were called. [PR #6275, opened by @ehz0ah](https://github.com/volcengine/OpenViking/pull/6275) · [Coauthor credit](https://github.com/volcengine/OpenViking/commit/b1d0fa51ef253716fdec819615918352e97dfd41) |
 | **[Tencent’s ncnn](https://github.com/Tencent/ncnn)** · Contributor | **Inference reliability.** I stabilized LogSumExp on CPU and Vulkan. Both backends now return a finite result for inputs like `[1000, 1000]`. [PR #7055](https://github.com/Tencent/ncnn/pull/7055) · [Numerical example](notes/ncnn-logsumexp.md) |
 
-As of December 10, 2026, **123 PRs I opened have merged across 39 upstream projects**, including **70** in the three projects above. [View public merged PRs](https://github.com/search?q=author%3Aktz03+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aktz03&type=pullrequests).
+As of December 17, 2026, **127 PRs I opened have merged across 40 upstream projects**, including **73** in the three projects above. [View public merged PRs](https://github.com/search?q=author%3Aktz03+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aktz03&type=pullrequests).
 
 ## Collaboration
 
@@ -71,7 +71,7 @@ Agent orchestration, recoverable workflows and checkpoints. In the historical sn
 
 `Agent memory` · `Context` · `Integrations`
 
-Memory, context and agent integrations. The December 1 count includes **32 authored** and **8 coauthored** PRs.
+Memory, context and agent integrations. The December 17 count includes **34 authored** and **8 coauthored** PRs.
 
 - Fixed [CR-delimited MCP event stream parsing](https://github.com/volcengine/OpenViking/pull/5973).
 - **Windows CLI discovery:** The launcher could miss an existing development executable; the fix selects the Windows filename while preserving the existing lookup order. [OpenViking #7251](https://github.com/volcengine/OpenViking/pull/7251) · [Case study](notes/openviking-windows-cli.md).
@@ -80,7 +80,7 @@ Memory, context and agent integrations. The December 1 count includes **32 autho
 
 `Inference` · `Correctness` · `Portability`
 
-Inference correctness, portability and bindings. The November 26 count includes **8 authored** and **3 coauthored** PRs.
+Inference correctness, portability and bindings. The December 17 count includes **9 authored** and **3 coauthored** PRs.
 
 - **Numerically stable inference:** Extreme finite inputs could produce infinities; the fix stabilizes LogSumExp on CPU and Vulkan. [ncnn #7055](https://github.com/Tencent/ncnn/pull/7055) · [Case study](notes/ncnn-logsumexp.md).
 - Addressed [FP16 GELU overflow on ARM and RISC-V](https://github.com/Tencent/ncnn/pull/7060).

@@ -13,7 +13,7 @@
 | **[ByteDance’s OpenViking](https://github.com/volcengine/OpenViking)** · Core contributor | **Agent memory.** I coauthored the LangChain fix that lets a restored conversation retain what was said, who said it, and which tools were called. [PR #6275, opened by @ehz0ah](https://github.com/volcengine/OpenViking/pull/6275) · [Coauthor credit](https://github.com/volcengine/OpenViking/commit/b1d0fa51ef253716fdec819615918352e97dfd41) |
 | **[Tencent’s ncnn](https://github.com/Tencent/ncnn)** · Contributor | **Inference reliability.** I stabilized LogSumExp on CPU and Vulkan. Both backends now return a finite result for inputs like `[1000, 1000]`. [PR #7055](https://github.com/Tencent/ncnn/pull/7055) · [Numerical example](notes/ncnn-logsumexp.md) |
 
-As of December 17, 2026, **127 PRs I opened have merged across 40 upstream projects**, including **73** in the three projects above. [View public merged PRs](https://github.com/search?q=author%3Aktz03+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aktz03&type=pullrequests).
+As of December 19, 2026, **128 PRs I opened have merged across 40 upstream projects**, including **74** in the three projects above. [View public merged PRs](https://github.com/search?q=author%3Aktz03+is%3Apr+is%3Amerged+is%3Apublic+-user%3Aktz03&type=pullrequests).
 
 ## Collaboration
 
@@ -60,7 +60,7 @@ A robot can finish a grasp motion while the object stays on the table. That gap 
 
 `Agent workflows` · `Recovery` · `Checkpoints`
 
-Agent orchestration, recoverable workflows and checkpoints. In the historical snapshot: **30 authored** and **2 coauthored** PRs.
+Agent orchestration, recoverable workflows and checkpoints. **31 authored** PRs (30 in the historical snapshot) and **2 coauthored** PRs.
 
 - **Recoverable human-in-the-loop workflows:** Preserved user text in thread snapshots. [Microsoft Agent Framework #8273](https://github.com/microsoft/agent-framework/pull/8273).
 - Fixed [BreakLoop handling in declarative workflows](https://github.com/microsoft/agent-framework/pull/9091).
